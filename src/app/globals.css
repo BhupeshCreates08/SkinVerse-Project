@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-heading: #4A3B32;
+  --color-body: #7A6A5D;
+
+  --color-brand: #D4A5A5;
+  --color-fg-brand: #C9A0A0;
+
+  --color-default: #E8DCCE;
+
+  --color-neutral-primary: #FDF8F3;
+  --color-neutral-primary-soft: #FDF8F3;
+  --color-neutral-secondary-soft: #F5EDE4;
+  --color-neutral-tertiary: #EDE1D3;
+
+  --radius-base: 0.5rem;
+}
